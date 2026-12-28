@@ -1,0 +1,155 @@
+# Sanitized TIFA lines - Tifa 2.1.19 + VODKA 0.9.2 test session (2026-12-29)
+# full viper.log: 4669 lines / ~520 s; personal paths removed; READY tail truncated (data=...)
+# included: READY, all FAR394 (6), SKIN381 (6), MID385/MID384, FAR386 (5), LOD389 (6), STREAM (5),
+#           RELOAD (2), OUTFIT390 (1), RESTORE, SOURCE activated/restored, FAR393 (19), LOD373 companion=true (66)
+# note: LOD373 req=[hd,mid,low,x] shows the requested rows per tier; tifa_hd_mid_low = what Tifa actually drew;
+#       skin381=[hd,mid,low,x] = SKIN381 matrix rows the game bound per tier
+
+[   319.595] TIFA READY V2.1.19-HD FAR394 FAR393 LOD389 OUTFIT390 DETAIL391 PRECISION392 SHADOW388 POSTURE387 FAR386 MID385 SOURCE384 MID384 ROLE383 IMPACT382 SKIN381 companion / FACE380 companion / WAIST379 FOOT375 LOD373 companion / HAIR372 ponytail band / HAIR370 empty native cap / HAIR369 body-owned strand visibility / HAIR367 joint back/arm contact / ARM365 native skin / HAIR365 VIEW362 PgUp/PgDn 12 outfits local Lucia only, player and companion, data=...
+[   322.177] TIFA STREAM waiting for body pair elapsed_ms=32
+[   323.406] TIFA OUTFIT390 restore layer=6
+[   323.563] TIFA SOURCE activated companion=false level=0 hosts=[5, 6]
+[   323.563] TIFA STREAM bound level=0 q=0 elapsed_ms=1418 distance=Some(0.0)
+[   324.095] TIFA SOURCE restored source=2 render=2
+[   324.096] TIFA RESTORE look=0 hosts_live=false
+[   324.227] TIFA SOURCE activated companion=false level=0 hosts=[5, 6]
+[   324.956] TIFA SOURCE restored source=2 render=2
+[   324.957] TIFA RESTORE look=0 hosts_live=false
+[   325.087] TIFA SOURCE activated companion=false level=0 hosts=[5, 6]
+[   386.354] TIFA SOURCE restored source=2 render=2
+[   386.362] TIFA RESTORE look=0 hosts_live=true
+[   386.603] TIFA FAR394 limb_remaps=[0, 0, 0, 26] pose_counts=[383, 383, 190, 114]
+[   386.605] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   386.702] TIFA MID385 host=5 v=0 channel=16 slot=27 bone=602c49ba weight=252 fallback=Some(24)
+[   386.703] TIFA MID385 host=5 mapped=6255 peer=Some(23)
+[   386.703] TIFA MID384 host=5 HD=62 MID=61
+[   386.743] TIFA MID385 host=6 v=0 channel=16 slot=98 bone=89ea2ed6 weight=255 fallback=Some(34)
+[   386.744] TIFA MID385 host=6 mapped=34946 peer=Some(47)
+[   386.744] TIFA MID384 host=6 HD=199 MID=198
+[   386.790] TIFA LOD389 level=1 cached_parts=0 prepare_us=179943 guard_us=8888 reuse=false
+[   386.795] TIFA SOURCE activated companion=true level=1 hosts=[5, 6]
+[   386.795] TIFA STREAM bound level=1 q=0 elapsed_ms=64650 distance=Some(10.922354)
+[   388.188] TIFA LOD373 companion=true camera_m=Some(13.883839) farthest_m=17.29 distance=Some(6.917031) vehicle=None player_vehicle=true req=[0,492,0,0] native_hd_mid_low=[0,492,0] tifa_hd_mid_low=[0,492,0] material_hosts=[117,117] refused=0 skin381=[0,234,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   390.161] TIFA SOURCE restored source=2 render=2
+[   390.162] TIFA RESTORE look=0 hosts_live=false
+[   390.179] TIFA FAR386 reuse CPU pair level=0
+[   390.179] TIFA FAR394 limb_remaps=[0, 0, 0, 26] pose_counts=[394, 383, 190, 114]
+[   390.182] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   390.232] TIFA LOD389 level=0 cached_parts=0 prepare_us=41493 guard_us=13049 reuse=true
+[   390.243] TIFA SOURCE activated companion=true level=0 hosts=[5, 6]
+[   390.300] TIFA LOD373 companion=true camera_m=Some(8.034257) farthest_m=13.75 distance=Some(1.9352468) vehicle=None player_vehicle=true req=[12,0,0,0] native_hd_mid_low=[12,0,0] tifa_hd_mid_low=[12,0,0] material_hosts=[3,3] refused=0 skin381=[6,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   392.313] TIFA LOD373 companion=true camera_m=Some(8.250884) farthest_m=8.25 distance=Some(0.81121516) vehicle=Some(1a57dbc37e9f7092) player_vehicle=true req=[660,0,0,0] native_hd_mid_low=[660,0,0] tifa_hd_mid_low=[660,0,0] material_hosts=[165,165] refused=0 skin381=[330,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   394.319] TIFA LOD373 companion=true camera_m=Some(7.896101) farthest_m=8.27 distance=Some(0.8112329) vehicle=Some(1a57dbc37e9f7092) player_vehicle=true req=[768,0,0,0] native_hd_mid_low=[768,0,0] tifa_hd_mid_low=[768,0,0] material_hosts=[192,192] refused=0 skin381=[384,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   396.327] TIFA LOD373 companion=true camera_m=Some(7.87685) farthest_m=7.90 distance=Some(0.8112329) vehicle=Some(1a57dbc37e9f7092) player_vehicle=true req=[708,0,0,0] native_hd_mid_low=[708,0,0] tifa_hd_mid_low=[708,0,0] material_hosts=[177,177] refused=0 skin381=[354,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   398.357] TIFA LOD373 companion=true camera_m=Some(4.0253124) farthest_m=7.89 distance=Some(1.9353925) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[608,0,0,0] native_hd_mid_low=[608,0,0] tifa_hd_mid_low=[608,0,0] material_hosts=[152,152] refused=0 skin381=[306,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   400.374] TIFA LOD373 companion=true camera_m=Some(3.271766) farthest_m=4.24 distance=Some(2.9309614) vehicle=None player_vehicle=false req=[744,0,0,0] native_hd_mid_low=[744,0,0] tifa_hd_mid_low=[744,0,0] material_hosts=[186,186] refused=0 skin381=[370,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   402.388] TIFA LOD373 companion=true camera_m=Some(5.5368757) farthest_m=5.54 distance=Some(2.693436) vehicle=None player_vehicle=false req=[772,0,0,0] native_hd_mid_low=[772,0,0] tifa_hd_mid_low=[772,0,0] material_hosts=[193,193] refused=0 skin381=[386,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   404.395] TIFA LOD373 companion=true camera_m=Some(8.309687) farthest_m=8.31 distance=Some(0.8527548) vehicle=None player_vehicle=true req=[576,0,0,0] native_hd_mid_low=[576,0,0] tifa_hd_mid_low=[576,0,0] material_hosts=[144,144] refused=0 skin381=[288,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   406.398] TIFA LOD373 companion=true camera_m=Some(7.8434916) farthest_m=8.45 distance=Some(0.8108268) vehicle=Some(1a57dbc37e9f7092) player_vehicle=true req=[592,0,0,0] native_hd_mid_low=[592,0,0] tifa_hd_mid_low=[592,0,0] material_hosts=[149,149] refused=0 skin381=[298,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   408.428] TIFA LOD373 companion=true camera_m=Some(4.2002587) farthest_m=7.79 distance=Some(2.6092548) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[620,0,0,0] native_hd_mid_low=[620,0,0] tifa_hd_mid_low=[620,0,0] material_hosts=[155,155] refused=0 skin381=[310,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   410.460] TIFA LOD373 companion=true camera_m=Some(4.103166) farthest_m=4.19 distance=Some(3.2724304) vehicle=None player_vehicle=false req=[804,0,0,0] native_hd_mid_low=[804,0,0] tifa_hd_mid_low=[804,0,0] material_hosts=[200,200] refused=0 skin381=[400,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   412.488] TIFA LOD373 companion=true camera_m=Some(4.583989) farthest_m=4.59 distance=Some(5.7873144) vehicle=None player_vehicle=false req=[232,4,0,0] native_hd_mid_low=[232,4,0] tifa_hd_mid_low=[232,4,0] material_hosts=[59,59] refused=0 skin381=[116,2,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   414.523] TIFA LOD373 companion=true camera_m=Some(2.3937469) farthest_m=4.61 distance=Some(2.4607842) vehicle=None player_vehicle=false req=[416,56,0,0] native_hd_mid_low=[416,56,0] tifa_hd_mid_low=[416,56,0] material_hosts=[118,118] refused=0 skin381=[208,28,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   416.557] TIFA LOD373 companion=true camera_m=Some(4.951794) farthest_m=4.98 distance=Some(1.0384213) vehicle=None player_vehicle=false req=[728,0,0,0] native_hd_mid_low=[728,0,0] tifa_hd_mid_low=[728,0,0] material_hosts=[182,182] refused=0 skin381=[364,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   418.627] TIFA LOD373 companion=true camera_m=Some(4.447415) farthest_m=4.91 distance=Some(0.92885447) vehicle=None player_vehicle=false req=[620,0,0,0] native_hd_mid_low=[620,0,0] tifa_hd_mid_low=[620,0,0] material_hosts=[155,155] refused=0 skin381=[310,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   420.638] TIFA LOD373 companion=true camera_m=Some(4.6381927) farthest_m=4.64 distance=Some(0.96355057) vehicle=None player_vehicle=false req=[616,0,0,0] native_hd_mid_low=[616,0,0] tifa_hd_mid_low=[616,0,0] material_hosts=[154,154] refused=0 skin381=[308,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   422.664] TIFA LOD373 companion=true camera_m=Some(7.391823) farthest_m=7.39 distance=Some(3.5130885) vehicle=None player_vehicle=false req=[624,0,0,0] native_hd_mid_low=[624,0,0] tifa_hd_mid_low=[624,0,0] material_hosts=[156,156] refused=0 skin381=[312,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   424.190] TIFA SOURCE restored source=0 render=0
+[   424.194] TIFA RESTORE look=0 hosts_live=false
+[   424.196] TIFA RELOAD companion reason=streaming waiting for current pair
+[   424.278] TIFA FAR386 reuse CPU pair level=1
+[   424.278] TIFA FAR394 limb_remaps=[0, 0, 0, 26] pose_counts=[383, 383, 190, 114]
+[   424.278] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   424.623] TIFA LOD389 level=1 cached_parts=2 prepare_us=29020 guard_us=317221 reuse=true
+[   424.630] TIFA SOURCE activated companion=true level=1 hosts=[5, 6]
+[   424.630] TIFA STREAM bound level=1 q=0 elapsed_ms=102485 distance=Some(7.0725875)
+[   424.678] TIFA LOD373 companion=true camera_m=Some(11.027377) farthest_m=11.03 distance=Some(7.1561923) vehicle=None player_vehicle=false req=[0,16,0,0] native_hd_mid_low=[0,16,0] tifa_hd_mid_low=[0,16,0] material_hosts=[4,4] refused=0 skin381=[0,8,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   426.714] TIFA LOD373 companion=true camera_m=Some(15.5414505) farthest_m=15.54 distance=Some(11.738404) vehicle=None player_vehicle=false req=[0,684,0,0] native_hd_mid_low=[0,684,0] tifa_hd_mid_low=[0,684,0] material_hosts=[171,171] refused=0 skin381=[0,342,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   428.743] TIFA LOD373 companion=true camera_m=Some(20.031965) farthest_m=20.03 distance=Some(16.297203) vehicle=None player_vehicle=false req=[0,646,0,0] native_hd_mid_low=[0,646,0] tifa_hd_mid_low=[0,646,0] material_hosts=[144,144] refused=0 skin381=[0,288,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   430.779] TIFA LOD373 companion=true camera_m=Some(24.687563) farthest_m=24.69 distance=Some(20.899334) vehicle=None player_vehicle=false req=[0,630,0,0] native_hd_mid_low=[0,630,0] tifa_hd_mid_low=[0,630,0] material_hosts=[131,131] refused=0 skin381=[0,262,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   432.808] TIFA FAR393 main_pose_rows req2=[0, 0, 208, 0] req3=[0, 0, 0, 0]
+[   432.809] TIFA LOD373 companion=true camera_m=Some(28.889) farthest_m=28.89 distance=Some(25.048126) vehicle=None player_vehicle=false req=[0,0,520,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   434.815] TIFA FAR393 main_pose_rows req2=[0, 0, 204, 0] req3=[0, 0, 0, 0]
+[   434.816] TIFA LOD373 companion=true camera_m=Some(28.663754) farthest_m=29.30 distance=Some(25.001497) vehicle=None player_vehicle=false req=[0,0,510,0] native_hd_mid_low=[0,510,0] tifa_hd_mid_low=[0,510,0] material_hosts=[102,102] refused=0 skin381=[0,0,204,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   436.837] TIFA FAR393 main_pose_rows req2=[0, 0, 16, 0] req3=[0, 0, 0, 0]
+[   436.838] TIFA LOD373 companion=true camera_m=Some(28.800005) farthest_m=28.88 distance=Some(24.982128) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,480,40,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,192,16,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   438.856] TIFA LOD373 companion=true camera_m=Some(28.867393) farthest_m=28.87 distance=Some(24.982128) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,520,0,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,208,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   440.881] TIFA LOD373 companion=true camera_m=Some(28.624557) farthest_m=28.90 distance=Some(24.982128) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,520,0,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,208,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   442.946] TIFA LOD373 companion=true camera_m=Some(28.625984) farthest_m=28.63 distance=Some(24.982128) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,536,0,0] native_hd_mid_low=[0,536,0] tifa_hd_mid_low=[0,536,0] material_hosts=[108,108] refused=0 skin381=[0,216,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   444.964] TIFA LOD373 companion=true camera_m=Some(28.522495) farthest_m=28.63 distance=Some(25.343908) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,524,0,0] native_hd_mid_low=[0,524,0] tifa_hd_mid_low=[0,524,0] material_hosts=[104,104] refused=0 skin381=[0,208,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   447.001] TIFA FAR393 main_pose_rows req2=[0, 0, 172, 0] req3=[0, 0, 0, 0]
+[   447.002] TIFA LOD373 companion=true camera_m=Some(39.135365) farthest_m=39.14 distance=Some(37.091244) vehicle=None player_vehicle=false req=[0,80,430,0] native_hd_mid_low=[0,510,0] tifa_hd_mid_low=[0,510,0] material_hosts=[102,102] refused=0 skin381=[0,32,172,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   449.011] TIFA FAR393 main_pose_rows req2=[0, 0, 196, 0] req3=[0, 0, 0, 0]
+[   449.012] TIFA LOD373 companion=true camera_m=Some(42.061993) farthest_m=44.66 distance=Some(40.306793) vehicle=None player_vehicle=false req=[0,0,488,0] native_hd_mid_low=[0,488,0] tifa_hd_mid_low=[0,488,0] material_hosts=[98,98] refused=0 skin381=[0,0,196,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   451.044] TIFA FAR393 main_pose_rows req2=[0, 0, 200, 0] req3=[0, 0, 0, 0]
+[   451.045] TIFA LOD373 companion=true camera_m=Some(31.604118) farthest_m=41.86 distance=Some(29.77227) vehicle=None player_vehicle=false req=[0,0,502,0] native_hd_mid_low=[0,502,0] tifa_hd_mid_low=[0,502,0] material_hosts=[100,100] refused=0 skin381=[0,0,200,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   453.046] TIFA FAR393 main_pose_rows req2=[0, 0, 200, 0] req3=[0, 0, 0, 0]
+[   453.047] TIFA LOD373 companion=true camera_m=Some(24.094482) farthest_m=31.43 distance=Some(22.351604) vehicle=None player_vehicle=false req=[0,0,500,0] native_hd_mid_low=[0,500,0] tifa_hd_mid_low=[0,500,0] material_hosts=[100,100] refused=0 skin381=[0,0,200,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   455.073] TIFA FAR393 main_pose_rows req2=[0, 0, 16, 0] req3=[0, 0, 0, 0]
+[   455.074] TIFA LOD373 companion=true camera_m=Some(8.053334) farthest_m=23.85 distance=Some(6.142396) vehicle=None player_vehicle=false req=[0,592,40,0] native_hd_mid_low=[0,632,0] tifa_hd_mid_low=[0,632,0] material_hosts=[146,146] refused=0 skin381=[0,276,16,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   455.303] TIFA SOURCE restored source=2 render=2
+[   455.304] TIFA RESTORE look=0 hosts_live=false
+[   455.312] TIFA FAR386 reuse CPU pair level=0
+[   455.312] TIFA FAR394 limb_remaps=[0, 0, 0, 26] pose_counts=[394, 383, 190, 114]
+[   455.312] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   455.355] TIFA LOD389 level=0 cached_parts=2 prepare_us=35940 guard_us=9613 reuse=true
+[   455.363] TIFA SOURCE activated companion=true level=0 hosts=[5, 6]
+[   457.088] TIFA LOD373 companion=true camera_m=Some(3.0560148) farthest_m=7.77 distance=Some(1.3905827) vehicle=None player_vehicle=false req=[688,0,0,0] native_hd_mid_low=[688,0,0] tifa_hd_mid_low=[688,0,0] material_hosts=[172,172] refused=0 skin381=[344,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   459.101] TIFA LOD373 companion=true camera_m=Some(3.4544697) farthest_m=3.79 distance=Some(2.2876093) vehicle=None player_vehicle=false req=[827,0,0,0] native_hd_mid_low=[826,0,0] tifa_hd_mid_low=[825,0,0] material_hosts=[207,207] refused=0 skin381=[416,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   461.139] TIFA LOD373 companion=true camera_m=Some(3.4986668) farthest_m=3.50 distance=Some(1.8504461) vehicle=None player_vehicle=false req=[821,0,0,0] native_hd_mid_low=[822,0,0] tifa_hd_mid_low=[823,0,0] material_hosts=[205,205] refused=0 skin381=[408,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   463.149] TIFA LOD373 companion=true camera_m=Some(3.8132298) farthest_m=3.81 distance=Some(1.2853731) vehicle=None player_vehicle=false req=[804,0,0,0] native_hd_mid_low=[804,0,0] tifa_hd_mid_low=[804,0,0] material_hosts=[201,201] refused=0 skin381=[406,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   465.175] TIFA LOD373 companion=true camera_m=Some(3.8963437) farthest_m=3.96 distance=Some(0.9131138) vehicle=None player_vehicle=false req=[648,0,0,0] native_hd_mid_low=[648,0,0] tifa_hd_mid_low=[648,0,0] material_hosts=[162,162] refused=0 skin381=[320,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   467.212] TIFA LOD373 companion=true camera_m=Some(2.4923582) farthest_m=3.89 distance=Some(2.4241822) vehicle=None player_vehicle=false req=[784,0,0,0] native_hd_mid_low=[784,0,0] tifa_hd_mid_low=[784,0,0] material_hosts=[196,196] refused=0 skin381=[392,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   469.229] TIFA LOD373 companion=true camera_m=Some(3.9716387) farthest_m=3.97 distance=Some(1.0309801) vehicle=None player_vehicle=false req=[784,0,0,0] native_hd_mid_low=[784,0,0] tifa_hd_mid_low=[784,0,0] material_hosts=[196,196] refused=0 skin381=[392,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   471.261] TIFA LOD373 companion=true camera_m=Some(4.4072747) farthest_m=4.41 distance=Some(1.7717738) vehicle=None player_vehicle=false req=[636,0,0,0] native_hd_mid_low=[636,0,0] tifa_hd_mid_low=[636,0,0] material_hosts=[159,159] refused=0 skin381=[318,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   473.265] TIFA LOD373 companion=true camera_m=Some(8.516684) farthest_m=8.52 distance=Some(5.445498) vehicle=None player_vehicle=false req=[796,0,0,0] native_hd_mid_low=[796,0,0] tifa_hd_mid_low=[796,0,0] material_hosts=[199,199] refused=0 skin381=[398,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   474.174] TIFA SOURCE restored source=0 render=0
+[   474.177] TIFA RESTORE look=0 hosts_live=false
+[   474.178] TIFA RELOAD companion reason=streaming waiting for current pair
+[   474.298] TIFA FAR386 reuse CPU pair level=1
+[   474.299] TIFA FAR394 limb_remaps=[0, 0, 0, 26] pose_counts=[383, 383, 190, 114]
+[   474.299] TIFA SKIN381 slots=[61,198] matrices=[383, 383, 190, 114] reduced=[0, 0, 134, 208]
+[   474.327] TIFA LOD389 level=1 cached_parts=2 prepare_us=26152 guard_us=5251 reuse=true
+[   474.329] TIFA SOURCE activated companion=true level=1 hosts=[5, 6]
+[   474.330] TIFA STREAM bound level=1 q=0 elapsed_ms=152185 distance=Some(7.7149653)
+[   475.291] TIFA LOD373 companion=true camera_m=Some(13.2512245) farthest_m=13.25 distance=Some(9.947429) vehicle=None player_vehicle=false req=[0,312,0,0] native_hd_mid_low=[0,312,0] tifa_hd_mid_low=[0,312,0] material_hosts=[78,78] refused=0 skin381=[0,156,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   477.306] TIFA LOD373 companion=true camera_m=Some(17.707628) farthest_m=17.71 distance=Some(14.496786) vehicle=None player_vehicle=false req=[0,620,0,0] native_hd_mid_low=[0,620,0] tifa_hd_mid_low=[0,620,0] material_hosts=[152,152] refused=0 skin381=[0,304,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   479.331] TIFA LOD373 companion=true camera_m=Some(22.28625) farthest_m=22.29 distance=Some(19.064196) vehicle=None player_vehicle=false req=[0,692,0,0] native_hd_mid_low=[0,692,0] tifa_hd_mid_low=[0,692,0] material_hosts=[147,147] refused=0 skin381=[0,294,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   481.365] TIFA FAR393 main_pose_rows req2=[0, 0, 100, 0] req3=[0, 0, 0, 0]
+[   481.366] TIFA LOD373 companion=true camera_m=Some(26.843409) farthest_m=26.84 distance=Some(23.638397) vehicle=None player_vehicle=false req=[0,274,250,0] native_hd_mid_low=[0,524,0] tifa_hd_mid_low=[0,524,0] material_hosts=[104,104] refused=0 skin381=[0,108,100,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   483.385] TIFA FAR393 main_pose_rows req2=[0, 0, 206, 0] req3=[0, 0, 0, 0]
+[   483.386] TIFA LOD373 companion=true camera_m=Some(31.39734) farthest_m=31.40 distance=Some(28.202646) vehicle=None player_vehicle=false req=[0,0,516,0] native_hd_mid_low=[0,516,0] tifa_hd_mid_low=[0,516,0] material_hosts=[103,103] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   485.402] TIFA FAR393 main_pose_rows req2=[0, 0, 210, 0] req3=[0, 0, 0, 0]
+[   485.403] TIFA LOD373 companion=true camera_m=Some(35.924057) farthest_m=35.92 distance=Some(32.762108) vehicle=None player_vehicle=false req=[0,0,516,0] native_hd_mid_low=[0,516,0] tifa_hd_mid_low=[0,516,0] material_hosts=[104,104] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   487.426] TIFA FAR393 main_pose_rows req2=[0, 0, 208, 0] req3=[0, 0, 0, 0]
+[   487.427] TIFA LOD373 companion=true camera_m=Some(40.50301) farthest_m=40.50 distance=Some(37.322227) vehicle=None player_vehicle=false req=[0,0,528,0] native_hd_mid_low=[0,528,0] tifa_hd_mid_low=[0,528,0] material_hosts=[105,105] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   489.453] TIFA FAR393 main_pose_rows req2=[0, 0, 208, 0] req3=[0, 0, 0, 0]
+[   489.454] TIFA LOD373 companion=true camera_m=Some(45.073563) farthest_m=45.07 distance=Some(41.89789) vehicle=None player_vehicle=false req=[0,0,520,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   491.497] TIFA FAR393 main_pose_rows req2=[0, 0, 208, 0] req3=[0, 0, 0, 0]
+[   491.498] TIFA LOD373 companion=true camera_m=Some(48.124603) farthest_m=48.12 distance=Some(45.133995) vehicle=None player_vehicle=false req=[0,0,520,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   493.516] TIFA FAR393 main_pose_rows req2=[0, 0, 208, 0] req3=[0, 0, 0, 0]
+[   493.517] TIFA LOD373 companion=true camera_m=Some(47.811558) farthest_m=48.28 distance=Some(44.65875) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,0,520,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   495.538] TIFA FAR393 main_pose_rows req2=[0, 0, 204, 0] req3=[0, 0, 0, 0]
+[   495.539] TIFA LOD373 companion=true camera_m=Some(47.866367) farthest_m=47.87 distance=Some(44.658783) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,0,510,0] native_hd_mid_low=[0,510,0] tifa_hd_mid_low=[0,510,0] material_hosts=[102,102] refused=0 skin381=[0,0,204,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   497.551] TIFA FAR393 main_pose_rows req2=[0, 0, 206, 0] req3=[0, 0, 0, 0]
+[   497.552] TIFA LOD373 companion=true camera_m=Some(47.866383) farthest_m=47.87 distance=Some(44.658783) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,0,514,0] native_hd_mid_low=[0,514,0] tifa_hd_mid_low=[0,514,0] material_hosts=[103,103] refused=0 skin381=[0,0,206,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   499.553] TIFA FAR393 main_pose_rows req2=[0, 0, 206, 0] req3=[0, 0, 0, 0]
+[   499.554] TIFA LOD373 companion=true camera_m=Some(47.784237) farthest_m=47.87 distance=Some(44.572357) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,0,516,0] native_hd_mid_low=[0,516,0] tifa_hd_mid_low=[0,516,0] material_hosts=[103,103] refused=0 skin381=[0,0,206,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   501.576] TIFA FAR393 main_pose_rows req2=[0, 0, 208, 0] req3=[0, 0, 0, 0]
+[   501.577] TIFA LOD373 companion=true camera_m=Some(35.29729) farthest_m=47.75 distance=Some(31.311275) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,0,520,0] native_hd_mid_low=[0,520,0] tifa_hd_mid_low=[0,520,0] material_hosts=[104,104] refused=0 skin381=[0,0,208,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   503.597] TIFA LOD373 companion=true camera_m=Some(15.510775) farthest_m=34.82 distance=Some(12.019864) vehicle=Some(1a57dbc37e9f7092) player_vehicle=false req=[0,572,0,0] native_hd_mid_low=[0,572,0] tifa_hd_mid_low=[0,572,0] material_hosts=[122,122] refused=0 skin381=[0,244,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   505.631] TIFA LOD373 companion=true camera_m=Some(15.12448) farthest_m=15.37 distance=Some(11.669081) vehicle=None player_vehicle=false req=[0,610,0,0] native_hd_mid_low=[0,610,0] tifa_hd_mid_low=[0,610,0] material_hosts=[153,153] refused=0 skin381=[0,306,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   507.645] TIFA LOD373 companion=true camera_m=Some(13.630321) farthest_m=15.14 distance=Some(10.275089) vehicle=None player_vehicle=false req=[0,674,0,0] native_hd_mid_low=[0,674,0] tifa_hd_mid_low=[0,674,0] material_hosts=[168,168] refused=0 skin381=[0,336,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   509.659] TIFA LOD373 companion=true camera_m=Some(9.792846) farthest_m=13.58 distance=Some(6.527162) vehicle=None player_vehicle=false req=[0,848,0,0] native_hd_mid_low=[0,848,0] tifa_hd_mid_low=[0,848,0] material_hosts=[212,212] refused=0 skin381=[0,424,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   510.233] TIFA SOURCE restored source=2 render=2
+[   510.238] TIFA RESTORE look=0 hosts_live=false
+[   510.247] TIFA FAR386 reuse CPU pair level=0
+[   510.247] TIFA FAR394 limb_remaps=[0, 0, 0, 26] pose_counts=[394, 383, 190, 114]
+[   510.247] TIFA SKIN381 slots=[62,199] matrices=[394, 383, 190, 114] reduced=[0, 0, 135, 209]
+[   510.293] TIFA LOD389 level=0 cached_parts=2 prepare_us=35019 guard_us=12671 reuse=true
+[   510.300] TIFA SOURCE activated companion=true level=0 hosts=[5, 6]
+[   511.702] TIFA LOD373 companion=true camera_m=Some(6.697313) farthest_m=9.59 distance=Some(3.2754154) vehicle=None player_vehicle=false req=[540,0,0,0] native_hd_mid_low=[540,0,0] tifa_hd_mid_low=[540,0,0] material_hosts=[135,135] refused=0 skin381=[270,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   513.770] TIFA LOD373 companion=true camera_m=Some(5.94256) farthest_m=6.65 distance=Some(2.6665318) vehicle=None player_vehicle=false req=[768,0,0,0] native_hd_mid_low=[768,0,0] tifa_hd_mid_low=[768,0,0] material_hosts=[192,192] refused=0 skin381=[384,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   515.784] TIFA LOD373 companion=true camera_m=Some(5.886839) farthest_m=5.94 distance=Some(2.6665316) vehicle=None player_vehicle=false req=[756,0,0,0] native_hd_mid_low=[756,0,0] tifa_hd_mid_low=[756,0,0] material_hosts=[189,189] refused=0 skin381=[378,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   517.815] TIFA LOD373 companion=true camera_m=Some(5.9098563) farthest_m=5.91 distance=Some(2.6665316) vehicle=None player_vehicle=false req=[744,0,0,0] native_hd_mid_low=[744,0,0] tifa_hd_mid_low=[744,0,0] material_hosts=[186,186] refused=0 skin381=[372,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
+[   519.820] TIFA LOD373 companion=true camera_m=Some(5.9800177) farthest_m=5.99 distance=Some(2.6665316) vehicle=None player_vehicle=false req=[732,0,0,0] native_hd_mid_low=[732,0,0] tifa_hd_mid_low=[732,0,0] material_hosts=[183,183] refused=0 skin381=[366,0,0,0] skin_wait=0 skin_stale=0 mesh_q=0
